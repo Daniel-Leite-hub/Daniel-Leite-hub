@@ -6,11 +6,9 @@
 
 Desenvolvendo aplicativos leves com IA, projetos web em TypeScript e ferramentas autorais de localização de jogos para PT-BR.
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Daniel%20Leite-0A66C2?style=flat-square)](https://www.linkedin.com/in/danielnunesleitedev/)
 [![Email](https://img.shields.io/badge/Email-danielalvesnl%40gmail.com-1F2937?style=flat-square&logo=gmail&logoColor=white)](mailto:danielalvesnl@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Daniel--Leite--hub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Daniel-Leite-hub)
-<!-- Quando quiser adicionar seu LinkedIn, descomente a linha abaixo e coloque seu link:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Daniel%20Leite-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU-USUARIO)
--->
 
 </div>
 
